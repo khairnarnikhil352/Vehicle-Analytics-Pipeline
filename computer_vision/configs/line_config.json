@@ -1,0 +1,12 @@
+{
+  "line": {
+    "x1": 30,
+    "y1": 280,
+    "x2": 990,
+    "y2": 280
+  },
+  "direction_mapping": {
+    "positive_to_negative": "OUT",
+    "negative_to_positive": "IN"
+  }
+}

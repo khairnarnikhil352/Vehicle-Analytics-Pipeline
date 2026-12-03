@@ -1,0 +1,33 @@
+# Phase 2: Primary GIE (PGIE) - Vehicle Detection Configuration
+#
+# IMPORTANT: Actual model weights and labels are NOT included in this repository.
+# Before running on an NVIDIA DeepStream Linux machine, place or point to a real
+# vehicle detection model (for example, NVIDIA TrafficCamNet / Primary_Detector
+# from /opt/nvidia/deepstream/deepstream/samples/models/ or a custom ONNX model).
+
+[property]
+gpu-id=0
+net-scale-factor=0.0039215697906911373
+model-color-format=0
+
+# Required external model files (paths are relative to this config file):
+onnx-file=../models/vehicle_detector.onnx
+model-engine-file=../models/vehicle_detector.engine
+labelfile-path=../models/vehicle_labels.txt
+
+# TensorRT precision: 0=FP32, 1=INT8, 2=FP16
+network-mode=2
+batch-size=1
+interval=0
+gie-unique-id=1
+process-mode=1
+network-type=0
+is-classifier=0
+maintain-aspect-ratio=1
+num-detected-classes=4
+cluster-mode=2
+
+[class-attrs-all]
+pre-cluster-threshold=0.25
+nms-iou-threshold=0.45
+topk=20

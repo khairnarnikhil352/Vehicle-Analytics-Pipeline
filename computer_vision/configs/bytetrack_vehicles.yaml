@@ -1,0 +1,11 @@
+# Tuned ByteTrack configuration for vehicle tracking across temporary occlusion.
+# Preserves Ultralytics ByteTrack compatibility while increasing track_buffer
+# so temporarily occluded vehicles retain their tracking ID longer.
+
+tracker_type: bytetrack
+track_high_thresh: 0.25
+track_low_thresh: 0.1
+new_track_thresh: 0.28
+track_buffer: 60
+match_thresh: 0.82
+fuse_score: True

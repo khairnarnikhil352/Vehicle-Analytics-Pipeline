@@ -1,0 +1,29 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+*.key
+*.crt
+*.pem
+
+# Python virtual environment & bytecode
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Generated outputs, videos, model weights & binaries
+outputs/
+*.mp4
+*.avi
+*.mov
+*.pt
+*.onnx
+*.engine
+*.exe
+*.log
+*.tmp
+
+# Frontend dependencies & build
+frontend/node_modules/
+frontend/dist/
